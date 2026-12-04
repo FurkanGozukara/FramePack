@@ -1,5 +1,7 @@
 # This repo is for SECourses APP : https://www.patreon.com/posts/126855226
 
+**Full guide, chapter notes and transcript on furkangozukara.com:** [FramePack 1-Click Installers: Image-to-Video on Just 6 GB VRAM](https://furkangozukara.com/apps/framepack-1-click-installers-image-to-video-on-just-6-gb-vram/)
+
 # Full tutorial video : https://youtu.be/HwMngohRmHg
 
 ## 1-Click to install on Windows, RunPod and Massed Compute with pre-compiled wheels of Sage Attention and Flash Attention, fully working
